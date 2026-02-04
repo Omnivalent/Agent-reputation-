@@ -1,0 +1,24 @@
+{
+  "name": "@agent-reputation/api",
+  "version": "0.1.0",
+  "description": "REST API server for Agent Reputation Protocol",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts"
+  },
+  "dependencies": {
+    "@agent-reputation/sdk": "file:../sdk",
+    "@solana/web3.js": "^1.87.0",
+    "express": "^4.18.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.0",
+    "@types/cors": "^2.8.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
