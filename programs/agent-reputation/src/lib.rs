@@ -1,6 +1,6 @@
 use anchor_lang::prelude::*;
 
-declare_id!("REPUTATi0NXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX");
+declare_id!("gvny6VDUkQLrEa6TduzUG7WP5g3NrbgWLMYjCyT6b3q");
 
 #[program]
 pub mod agent_reputation {
